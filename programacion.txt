@@ -9,24 +9,16 @@ STVE  [-P57t6dgMhyRS1utX7rg]  fuente: web
   04:30 - 05:00  NOTICIERO CIENTÍFICO Y CULTURAL Difunde noticias y avances en ciencia, tecnología, innovación y cultura de Iberoamérica,
   05:00 - 06:00  DOCUMENTAL Documentales sobre historia, cultura, ciencia y sociedad que enriquecen el aprendizaje y promueven la reflexi
   06:00 - 07:00  SUPER NIÑOS PEQUEÑOS, GRANDES GENIOS Programa infantil que estimula la curiosidad y creatividad de los niños mediante ex
-  07:00 - 07:35  MATEMÁTICAS 7.°, 8.°, 9.° Lecciones educativas de matemáticas para séptimo, octavo y noveno grado que refuerzan conocimi
-  07:35 - 08:10  INGLÉS 7.°, 8.°, 9.° Lecciones educativas de inglés para séptimo, octavo y noveno grado que fortalecen el aprendizaje de
-  08:10 - 08:45  ESPAÑOL 7.°, 8.°, 9.° Lecciones educativas de español para séptimo, octavo y noveno grado que fortalecen la lectura, esc
-  08:45 - 09:15  TECNOLOGÍA 7.°, 8.°, 9.° Lecciones educativas de tecnología para séptimo, octavo y noveno grado que desarrollan habilida
-  09:15 - 09:30  RECESO Hacer una pausa y prepararse para continuar disfrutando de los contenidos educativos y culturales de STVE Telebás
-  09:30 - 10:05  CCNN 7.°, 8.°, 9.° Lecciones educativas de ciencias naturales para séptimo, octavo y noveno grado que promueven el conoc
-  10:05 - 10:40  EEAA 7.°, 8.°, 9.° Lecciones educativas de educación artística para séptimo, octavo y noveno grado que fomentan la creat
-  10:40 - 11:15  CCSS 7.°, 8.°, 9.° Lecciones educativas de ciencias sociales para séptimo, octavo y noveno grado que fortalecen el conoc
-  11:15 - 11:50  EEFF 7.°, 8.°, 9.° Lecciones educativas de educación física para séptimo, octavo y noveno grado que promueven la activid
-  11:50 - 13:10  RECESO Hacer una pausa y prepararse para continuar disfrutando de los contenidos educativos y culturales de STVE Telebás
-  13:10 - 13:45  ESPAÑOL 7.°, 8.°, 9.° Lecciones educativas de español para séptimo, octavo y noveno grado que fortalecen la lectura, esc
-  13:45 - 14:15  TECNOLOGÍA 7.°, 8.°, 9.° Lecciones educativas de tecnología para séptimo, octavo y noveno grado que desarrollan habilida
-  14:15 - 14:30  RECESO Hacer una pausa y prepararse para continuar disfrutando de los contenidos educativos y culturales de STVE Telebás
-  14:30 - 15:05  CCNN 7.°, 8.°, 9.° Lecciones educativas de ciencias naturales para séptimo, octavo y noveno grado que promueven el conoc
-  15:05 - 15:40  EEAA 7.°, 8.°, 9.° Lecciones educativas de educación artística para séptimo, octavo y noveno grado que fomentan la creat
-  15:40 - 16:15  CCSS 7.°, 8.°, 9.° Lecciones educativas de ciencias sociales para séptimo, octavo y noveno grado que fortalecen el conoc
-  16:15 - 16:50  EEFF 7.°, 8.°, 9.° Lecciones educativas de educación física para séptimo, octavo y noveno grado que promueven la activid
-  16:50 - 17:00  RECESO Hacer una pausa y prepararse para continuar disfrutando de los contenidos educativos y culturales de STVE Telebás
+  07:00 - 08:10  PLAZA SESAMO Serie infantil educativa que enseña a los niños a contar, leer, conocer colores y valores como la amistad, 
+  08:10 - 09:00  LA CHUNCHETERÍA Fomentar valores, curiosidad y autoaprendizaje mediante manualidades y cuentos.
+  09:00 - 10:00  EDUCADORES Foro educativo con expertos en docencia e invitados especiales sobre temas de interés nacional para docentes.
+  10:00 - 10:30  TECLADO EN MANO Realiza algo nuevo, deja el miedo al éxito y con tu teclado en mano, haz magia desde tu hogar.
+  10:30 - 11:00  NOTICIERO CIENTÍFICO Y CULTURAL Difunde noticias y avances en ciencia, tecnología, innovación y cultura de Iberoamérica,
+  11:00 - 11:30  VISIONES EDUCATIVAS Video podcast que enriquece la formación de estudiantes y docentes con entrevistas y actividades prá
+  11:30 - 13:00  ESPAÑOL PARA TODOS El español es rico en vocablos. Aprende a hablarlo y escribirlo bien con Andrea Obando.
+  13:00 - 15:05  DOCUMENTAL Documentales sobre historia, cultura, ciencia y sociedad que enriquecen el aprendizaje y promueven la reflexi
+  15:05 - 16:00  PINCELADAS Serie documental sobre artistas hondureños: su proceso creativo y cómo el arte transforma su entorno e inspir
+  16:00 - 17:00  UN AÑO PARA RECORDAR Es un especial de cierre escolar que reúne las anécdotas, experiencias y aprendizajes de los estudi
   17:00 - 18:00  DOCUMENTAL Documentales sobre historia, cultura, ciencia y sociedad que enriquecen el aprendizaje y promueven la reflexi
   18:00 - 18:30  AL RITMO DEL XIQUE Aprende paso a paso a bailar danzas folklóricas al ritmo del xique, cimentando la cultura y el respet
   18:30 - 19:00  NOTICIERO CIENTÍFICO Y CULTURAL Difunde noticias y avances en ciencia, tecnología, innovación y cultura de Iberoamérica,
@@ -55,6 +47,7 @@ Deportes TVC HON  [-P3YxJH0O5lSHk9XHDMz]  fuente: web
   23:30 - 00:00  Ida y Vuelta
 
 Canal 5 HD HON  [-P2rlc_nYDXmxf_2jGii]  fuente: gatotv
+  00:00 - 00:05  El Macaneo TV
   00:05 - 02:20  X0 Da Dinero
   02:20 - 03:50  La Rosa de Guadalupe
   03:50 - 04:45  El Cinco de Noche
@@ -75,6 +68,7 @@ Canal 5 HD HON  [-P2rlc_nYDXmxf_2jGii]  fuente: gatotv
   22:30 - 00:00  Frente a Frente
 
 Canal 5 HON   [-P2kf9CH99dNh6b94yCp]  fuente: gatotv
+  00:00 - 00:05  El Macaneo TV
   00:05 - 02:20  X0 Da Dinero
   02:20 - 03:50  La Rosa de Guadalupe
   03:50 - 04:45  El Cinco de Noche

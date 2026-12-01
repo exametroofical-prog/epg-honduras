@@ -48,93 +48,53 @@
         },
         {
           "i": "07:00",
-          "f": "07:35",
-          "p": "MATEMÁTICAS 7.°, 8.°, 9.° Lecciones educativas de matemáticas para séptimo, octavo y noveno grado que refuerzan conocimi"
-        },
-        {
-          "i": "07:35",
           "f": "08:10",
-          "p": "INGLÉS 7.°, 8.°, 9.° Lecciones educativas de inglés para séptimo, octavo y noveno grado que fortalecen el aprendizaje de"
+          "p": "PLAZA SESAMO Serie infantil educativa que enseña a los niños a contar, leer, conocer colores y valores como la amistad, "
         },
         {
           "i": "08:10",
-          "f": "08:45",
-          "p": "ESPAÑOL 7.°, 8.°, 9.° Lecciones educativas de español para séptimo, octavo y noveno grado que fortalecen la lectura, esc"
+          "f": "09:00",
+          "p": "LA CHUNCHETERÍA Fomentar valores, curiosidad y autoaprendizaje mediante manualidades y cuentos."
         },
         {
-          "i": "08:45",
-          "f": "09:15",
-          "p": "TECNOLOGÍA 7.°, 8.°, 9.° Lecciones educativas de tecnología para séptimo, octavo y noveno grado que desarrollan habilida"
+          "i": "09:00",
+          "f": "10:00",
+          "p": "EDUCADORES Foro educativo con expertos en docencia e invitados especiales sobre temas de interés nacional para docentes."
         },
         {
-          "i": "09:15",
-          "f": "09:30",
-          "p": "RECESO Hacer una pausa y prepararse para continuar disfrutando de los contenidos educativos y culturales de STVE Telebás"
+          "i": "10:00",
+          "f": "10:30",
+          "p": "TECLADO EN MANO Realiza algo nuevo, deja el miedo al éxito y con tu teclado en mano, haz magia desde tu hogar."
         },
         {
-          "i": "09:30",
-          "f": "10:05",
-          "p": "CCNN 7.°, 8.°, 9.° Lecciones educativas de ciencias naturales para séptimo, octavo y noveno grado que promueven el conoc"
+          "i": "10:30",
+          "f": "11:00",
+          "p": "NOTICIERO CIENTÍFICO Y CULTURAL Difunde noticias y avances en ciencia, tecnología, innovación y cultura de Iberoamérica,"
         },
         {
-          "i": "10:05",
-          "f": "10:40",
-          "p": "EEAA 7.°, 8.°, 9.° Lecciones educativas de educación artística para séptimo, octavo y noveno grado que fomentan la creat"
+          "i": "11:00",
+          "f": "11:30",
+          "p": "VISIONES EDUCATIVAS Video podcast que enriquece la formación de estudiantes y docentes con entrevistas y actividades prá"
         },
         {
-          "i": "10:40",
-          "f": "11:15",
-          "p": "CCSS 7.°, 8.°, 9.° Lecciones educativas de ciencias sociales para séptimo, octavo y noveno grado que fortalecen el conoc"
+          "i": "11:30",
+          "f": "13:00",
+          "p": "ESPAÑOL PARA TODOS El español es rico en vocablos. Aprende a hablarlo y escribirlo bien con Andrea Obando."
         },
         {
-          "i": "11:15",
-          "f": "11:50",
-          "p": "EEFF 7.°, 8.°, 9.° Lecciones educativas de educación física para séptimo, octavo y noveno grado que promueven la activid"
-        },
-        {
-          "i": "11:50",
-          "f": "13:10",
-          "p": "RECESO Hacer una pausa y prepararse para continuar disfrutando de los contenidos educativos y culturales de STVE Telebás"
-        },
-        {
-          "i": "13:10",
-          "f": "13:45",
-          "p": "ESPAÑOL 7.°, 8.°, 9.° Lecciones educativas de español para séptimo, octavo y noveno grado que fortalecen la lectura, esc"
-        },
-        {
-          "i": "13:45",
-          "f": "14:15",
-          "p": "TECNOLOGÍA 7.°, 8.°, 9.° Lecciones educativas de tecnología para séptimo, octavo y noveno grado que desarrollan habilida"
-        },
-        {
-          "i": "14:15",
-          "f": "14:30",
-          "p": "RECESO Hacer una pausa y prepararse para continuar disfrutando de los contenidos educativos y culturales de STVE Telebás"
-        },
-        {
-          "i": "14:30",
+          "i": "13:00",
           "f": "15:05",
-          "p": "CCNN 7.°, 8.°, 9.° Lecciones educativas de ciencias naturales para séptimo, octavo y noveno grado que promueven el conoc"
+          "p": "DOCUMENTAL Documentales sobre historia, cultura, ciencia y sociedad que enriquecen el aprendizaje y promueven la reflexi"
         },
         {
           "i": "15:05",
-          "f": "15:40",
-          "p": "EEAA 7.°, 8.°, 9.° Lecciones educativas de educación artística para séptimo, octavo y noveno grado que fomentan la creat"
+          "f": "16:00",
+          "p": "PINCELADAS Serie documental sobre artistas hondureños: su proceso creativo y cómo el arte transforma su entorno e inspir"
         },
         {
-          "i": "15:40",
-          "f": "16:15",
-          "p": "CCSS 7.°, 8.°, 9.° Lecciones educativas de ciencias sociales para séptimo, octavo y noveno grado que fortalecen el conoc"
-        },
-        {
-          "i": "16:15",
-          "f": "16:50",
-          "p": "EEFF 7.°, 8.°, 9.° Lecciones educativas de educación física para séptimo, octavo y noveno grado que promueven la activid"
-        },
-        {
-          "i": "16:50",
+          "i": "16:00",
           "f": "17:00",
-          "p": "RECESO Hacer una pausa y prepararse para continuar disfrutando de los contenidos educativos y culturales de STVE Telebás"
+          "p": "UN AÑO PARA RECORDAR Es un especial de cierre escolar que reúne las anécdotas, experiencias y aprendizajes de los estudi"
         },
         {
           "i": "17:00",
@@ -271,6 +231,11 @@
       "slug": "5_el_lider_honduras",
       "rows": [
         {
+          "i": "00:00",
+          "f": "00:05",
+          "p": "El Macaneo TV"
+        },
+        {
           "i": "00:05",
           "f": "02:20",
           "p": "X0 Da Dinero"
@@ -367,6 +332,11 @@
       "fuente": "gatotv",
       "slug": "5_el_lider_honduras",
       "rows": [
+        {
+          "i": "00:00",
+          "f": "00:05",
+          "p": "El Macaneo TV"
+        },
         {
           "i": "00:05",
           "f": "02:20",
