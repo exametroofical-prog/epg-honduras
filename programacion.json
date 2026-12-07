@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-06",
+  "fecha": "2026-12-07",
   "canales": {
     "-P57t6dgMhyRS1utX7rg": {
       "nombre": "STVE",
@@ -8,148 +8,133 @@
       "rows": [
         {
           "i": "00:00",
-          "f": "01:00",
-          "p": "DOCUMENTAL Documentales sobre historia, cultura, ciencia y sociedad que enriquecen el aprendizaje y promueven la reflexi"
-        },
-        {
-          "i": "01:00",
-          "f": "01:30",
-          "p": "NI UNA MENOS, NI UNA SOLA Visibiliza la lucha contra la violencia de género en Iberoamérica, dando voz a mujeres, colect"
-        },
-        {
-          "i": "01:30",
           "f": "02:00",
-          "p": "CLANDESTINO Serie documental sobre la guerrilla urbana que en los setentas combatió al régimen priísta en México."
+          "p": "LA PELICULA DE FRANCISCO MORAZÁN La película retrata la vida de Francisco Morazán, su lucha por la unión centroamericana"
         },
         {
           "i": "02:00",
+          "f": "02:30",
+          "p": "MANZANA CIENTÍFICA Espacio educativo que despierta la curiosidad y acerca la ciencia a los estudiantes de forma dinámica"
+        },
+        {
+          "i": "02:30",
           "f": "03:00",
-          "p": "SONORO Explora el universo sonoro con mirada formativa, acercando la música a la sociedad y descubriendo nuevos talentos"
+          "p": "GUARDIANES DE LA TIERRA Crear conciencia sobre el cuidado ambiental, la protección de la naturaleza y la preservación de"
         },
         {
           "i": "03:00",
-          "f": "03:30",
-          "p": "EDUCACIÓN Y DESARROLLO Foro televisivo de la UNAD que aborda temas sociales, políticos y económicos del ámbito educativo"
-        },
-        {
-          "i": "03:30",
           "f": "04:00",
-          "p": "DESCUBRIENDO IDEAS Serie de divulgación científica que presenta proyectos innovadores de científicos mexicanos y su impa"
+          "p": "VIDAS Y BEBIDAS Explora tradiciones, sabores y aspectos culturales que forman parte de nuestra sociedad."
         },
         {
           "i": "04:00",
+          "f": "04:30",
+          "p": "LA LLEVA Muestra las vivencias de niños y jóvenes de distintas comunidades, promoviendo la empatía, el intercambio cultu"
+        },
+        {
+          "i": "04:30",
           "f": "05:00",
-          "p": "CÓDIGO VERDE Analiza las causas que afectan nuestro entorno desde una perspectiva periodística, académica y ciudadana."
+          "p": "NOTICIERO CIENTÍFICO Y CULTURAL Difunde noticias y avances en ciencia, tecnología, innovación y cultura de Iberoamérica,"
         },
         {
           "i": "05:00",
           "f": "06:00",
-          "p": "TIEMPO DE TERTULIA Abordaba temas de actualidad cultural y social desde una perspectiva iberoamericana."
+          "p": "DOCUMENTAL Documentales sobre historia, cultura, ciencia y sociedad que enriquecen el aprendizaje y promueven la reflexi"
         },
         {
           "i": "06:00",
-          "f": "06:30",
-          "p": "HORIZONTES Historia de las civilizaciones precolombinas, específicamente sobre la cultura maya."
+          "f": "07:00",
+          "p": "SUPER NIÑOS PEQUEÑOS, GRANDES GENIOS Programa infantil que estimula la curiosidad y creatividad de los niños mediante ex"
         },
         {
-          "i": "06:30",
-          "f": "07:30",
-          "p": "EUCARISTÍA EN VIVO Acompaña este momento de oración, reflexión y encuentro espiritual desde donde estés."
-        },
-        {
-          "i": "07:30",
-          "f": "08:00",
-          "p": "ACTÍVATE Programa de ejercicios que guía rutinas de entrenamiento para mantenerte en forma desde casa, mejorando tu salu"
-        },
-        {
-          "i": "08:00",
-          "f": "09:00",
+          "i": "07:00",
+          "f": "08:10",
           "p": "PLAZA SESAMO Serie infantil educativa que enseña a los niños a contar, leer, conocer colores y valores como la amistad, "
+        },
+        {
+          "i": "08:10",
+          "f": "09:00",
+          "p": "LA CHUNCHETERÍA Fomentar valores, curiosidad y autoaprendizaje mediante manualidades y cuentos."
         },
         {
           "i": "09:00",
           "f": "10:00",
-          "p": "SUPER NIÑOS PEQUEÑOS, GRANDES GENIOS Programa infantil que estimula la curiosidad y creatividad de los niños mediante ex"
+          "p": "EDUCADORES Foro educativo con expertos en docencia e invitados especiales sobre temas de interés nacional para docentes."
         },
         {
           "i": "10:00",
+          "f": "10:30",
+          "p": "TECLADO EN MANO Realiza algo nuevo, deja el miedo al éxito y con tu teclado en mano, haz magia desde tu hogar."
+        },
+        {
+          "i": "10:30",
           "f": "11:00",
-          "p": "TIEMPO PARA APRENDER: COMUNICACIÓN 1ER. GRADO"
+          "p": "NOTICIERO CIENTÍFICO Y CULTURAL Difunde noticias y avances en ciencia, tecnología, innovación y cultura de Iberoamérica,"
         },
         {
           "i": "11:00",
           "f": "11:30",
-          "p": "REP. AL RITMO DEL XIQUE Aprende paso a paso a bailar danzas folklóricas al ritmo del xique, cimentando la cultura y el r"
+          "p": "VISIONES EDUCATIVAS Video podcast que enriquece la formación de estudiantes y docentes con entrevistas y actividades prá"
         },
         {
           "i": "11:30",
           "f": "13:00",
-          "p": "NCC REPORTE CLIMÁTICO Aborda el calentamiento global y el cambio climático desde un enfoque de periodismo de soluciones "
+          "p": "ESPAÑOL PARA TODOS El español es rico en vocablos. Aprende a hablarlo y escribirlo bien con Andrea Obando."
         },
         {
           "i": "13:00",
-          "f": "14:00",
+          "f": "15:05",
           "p": "DOCUMENTAL Documentales sobre historia, cultura, ciencia y sociedad que enriquecen el aprendizaje y promueven la reflexi"
         },
         {
-          "i": "14:00",
+          "i": "15:05",
           "f": "16:00",
-          "p": "TARDES DE CONCIERTO Promueve el talento artístico nacional y fortalece la identidad y el orgullo hondureño a través de c"
+          "p": "PINCELADAS Serie documental sobre artistas hondureños: su proceso creativo y cómo el arte transforma su entorno e inspir"
         },
         {
           "i": "16:00",
           "f": "17:00",
-          "p": "REP. ¿QUÉ PASÓ ENTONCES? Arnulfo Ramírez de la costa presenta hechos de honduras y el mundo, con obras e investigaciones"
+          "p": "UN AÑO PARA RECORDAR Es un especial de cierre escolar que reúne las anécdotas, experiencias y aprendizajes de los estudi"
         },
         {
           "i": "17:00",
           "f": "18:00",
-          "p": "COLOMBIAR Serie documental que explora la diversidad cultural de colombia, destacando sus tradiciones, territorios y com"
+          "p": "DOCUMENTAL Documentales sobre historia, cultura, ciencia y sociedad que enriquecen el aprendizaje y promueven la reflexi"
         },
         {
           "i": "18:00",
           "f": "18:30",
-          "p": "LA CLAVE DEL ÉXITO Relatos de éxito que contagian el deseo de superación en emprendedores hondureños."
+          "p": "AL RITMO DEL XIQUE Aprende paso a paso a bailar danzas folklóricas al ritmo del xique, cimentando la cultura y el respet"
         },
         {
           "i": "18:30",
           "f": "19:00",
-          "p": "DE LOS DIOSES, EL MAÍZ Un recorrido por la historia y cultura del maíz, alimento sagrado que ha forjado la identidad de "
+          "p": "NOTICIERO CIENTÍFICO Y CULTURAL Difunde noticias y avances en ciencia, tecnología, innovación y cultura de Iberoamérica,"
         },
         {
           "i": "19:00",
           "f": "20:00",
-          "p": "HUELLAS HISTÓRICAS DE HONDURAS Documental que recorre lugares emblemáticos de honduras para descubrir los hechos que mol"
+          "p": "SIGNOS VITALES Espacio dedicado a la salud y el bienestar, con información y consejos para fomentar hábitos saludables y"
         },
         {
           "i": "20:00",
           "f": "21:00",
-          "p": "PANORAMA JUDICIAL Programa del Poder Judicial de Honduras."
+          "p": "NCC REVOLUCIONARIA Espacio informativo sobre cómo la inteligencia artificial transforma la ciencia, la tecnología y la s"
         },
         {
           "i": "21:00",
-          "f": "21:30",
-          "p": "NCC SALUD Emisión semanal del NCC especializada en ciencias médicas y tecnologías de la salud. Ofrece información verifi"
-        },
-        {
-          "i": "21:30",
           "f": "22:00",
-          "p": "CLANDESTINO Serie documental sobre la guerrilla urbana que en los setentas combatió al régimen priísta en México."
+          "p": "VIDAS Y BEBIDAS Explora tradiciones, sabores y aspectos culturales que forman parte de nuestra sociedad."
         },
         {
           "i": "22:00",
-          "f": "22:30",
-          "p": "NI UNA MENOS, NI UNA SOLA Visibiliza la lucha contra la violencia de género en Iberoamérica, dando voz a mujeres, colect"
-        },
-        {
-          "i": "22:30",
           "f": "23:00",
-          "p": "CREADORAS Serie documental que retrata a ocho mujeres con discapacidad, destacando sus saberes, oficios y capacidades."
+          "p": "COLOMBIAR Serie documental que explora la diversidad cultural de colombia, destacando sus tradiciones, territorios y com"
         },
         {
           "i": "23:00",
           "f": "00:00",
-          "p": "COLOMBIAR Serie documental que explora la diversidad cultural de colombia, destacando sus tradiciones, territorios y com"
+          "p": "DOCUMENTAL Documentales sobre historia, cultura, ciencia y sociedad que enriquecen el aprendizaje y promueven la reflexi"
         }
       ]
     },
@@ -159,27 +144,7 @@
       "slug": "https://www.deportestvc.com/programacion",
       "rows": [
         {
-          "i": "00:00",
-          "f": "04:00",
-          "p": "Partido en Repetición"
-        },
-        {
-          "i": "04:00",
-          "f": "04:30",
-          "p": "Sueño de Primera"
-        },
-        {
-          "i": "04:30",
-          "f": "05:00",
-          "p": "DxT en 3 Letras"
-        },
-        {
-          "i": "05:00",
-          "f": "06:00",
-          "p": "Compacto Futbolero en 60"
-        },
-        {
-          "i": "06:00",
+          "i": "02:00",
           "f": "08:00",
           "p": "Partido en Repetición"
         },
@@ -190,13 +155,8 @@
         },
         {
           "i": "09:00",
-          "f": "09:30",
-          "p": "Sueño de Primera"
-        },
-        {
-          "i": "09:30",
           "f": "10:00",
-          "p": "Agenda Deportiva"
+          "p": "KickOff"
         },
         {
           "i": "10:00",
@@ -206,7 +166,7 @@
         {
           "i": "12:00",
           "f": "13:00",
-          "p": "Con Pineda Chacón"
+          "p": "KickOff"
         },
         {
           "i": "13:00",
@@ -220,23 +180,48 @@
         },
         {
           "i": "16:00",
-          "f": "17:15",
-          "p": "La Previa"
+          "f": "16:30",
+          "p": "Motagua TV"
         },
         {
-          "i": "17:15",
-          "f": "19:15",
-          "p": "Real España vs. Estrella Roja / Repechaje vuelta"
+          "i": "16:30",
+          "f": "18:00",
+          "p": "Radio House"
         },
         {
-          "i": "19:15",
+          "i": "18:00",
+          "f": "19:00",
+          "p": "Pase al Mundo"
+        },
+        {
+          "i": "19:00",
+          "f": "20:00",
+          "p": "Ida y Vuelta"
+        },
+        {
+          "i": "20:00",
+          "f": "21:00",
+          "p": "Ante la Afición"
+        },
+        {
+          "i": "21:00",
+          "f": "21:15",
+          "p": "Compacto Futbolero en 60"
+        },
+        {
+          "i": "21:15",
           "f": "22:00",
-          "p": "La Noche del Gol"
+          "p": "Fútbol a Fondo"
         },
         {
           "i": "22:00",
+          "f": "23:30",
+          "p": "Radio House"
+        },
+        {
+          "i": "23:30",
           "f": "00:00",
-          "p": "Partido en Repetición"
+          "p": "Ida y Vuelta"
         }
       ]
     },
@@ -246,74 +231,94 @@
       "slug": "5_el_lider_honduras",
       "rows": [
         {
-          "i": "00:00",
-          "f": "01:50",
-          "p": "El Macaneo TV"
-        },
-        {
-          "i": "01:50",
-          "f": "03:10",
-          "p": "Como dice el dicho"
-        },
-        {
-          "i": "03:10",
-          "f": "05:40",
-          "p": "Las Mañanas del 5"
-        },
-        {
-          "i": "05:40",
-          "f": "08:00",
-          "p": "El Vuelo"
-        },
-        {
-          "i": "08:00",
-          "f": "12:00",
-          "p": "5 Deportivo"
-        },
-        {
-          "i": "12:00",
-          "f": "14:30",
+          "i": "00:05",
+          "f": "02:20",
           "p": "X0 Da Dinero"
         },
         {
-          "i": "14:30",
-          "f": "16:05",
-          "p": "Sobre las olas"
+          "i": "02:20",
+          "f": "03:50",
+          "p": "La Rosa de Guadalupe"
         },
         {
-          "i": "16:05",
+          "i": "03:50",
+          "f": "04:45",
+          "p": "El Cinco de Noche"
+        },
+        {
+          "i": "04:45",
+          "f": "05:40",
+          "p": "Noticiero TN5 Dominical"
+        },
+        {
+          "i": "05:40",
+          "f": "07:00",
+          "p": "Noticiero TN5 Matutino"
+        },
+        {
+          "i": "07:00",
+          "f": "09:00",
+          "p": "Frente a Frente"
+        },
+        {
+          "i": "09:00",
+          "f": "11:00",
+          "p": "Las Mañanas del 5"
+        },
+        {
+          "i": "11:00",
+          "f": "12:00",
+          "p": "Los Doctores"
+        },
+        {
+          "i": "12:00",
+          "f": "13:00",
+          "p": "La Rosa de Guadalupe"
+        },
+        {
+          "i": "13:00",
+          "f": "14:00",
+          "p": "Como dice el dicho"
+        },
+        {
+          "i": "14:00",
+          "f": "15:00",
+          "p": "Yo soy Betty, la fea"
+        },
+        {
+          "i": "15:00",
+          "f": "17:00",
+          "p": "#ConTODO"
+        },
+        {
+          "i": "17:00",
           "f": "18:00",
-          "p": "X-Men Orígenes: Wolverine"
+          "p": "El Hilo"
         },
         {
           "i": "18:00",
           "f": "19:00",
-          "p": "Noticiero TN5 Dominical"
+          "p": "La Rosa de Guadalupe"
         },
         {
           "i": "19:00",
           "f": "20:00",
-          "p": "El Cinco de Noche"
+          "p": "Karsu: La Fuerza de Una Madre"
         },
         {
           "i": "20:00",
-          "f": "21:45",
-          "p": "Dog. Un Viaje Salvaje"
+          "f": "21:00",
+          "p": "Guardián de mi vida"
         },
         {
-          "i": "21:45",
-          "f": "22:45",
-          "p": "Noticiero TN5 Dominical"
+          "i": "21:00",
+          "f": "22:30",
+          "p": "Noticiero TN5 Estelar"
         },
         {
-          "i": "22:45",
-          "f": "23:45",
-          "p": "Como dice el dicho"
-        },
-        {
-          "i": "23:45",
+          "i": "22:30",
           "f": "00:00",
-          "p": "El Macaneo TV"
+          "p": "Frente a Frente"
         }
       ]
     },
@@ -323,74 +328,94 @@
       "slug": "5_el_lider_honduras",
       "rows": [
         {
-          "i": "00:00",
-          "f": "01:50",
-          "p": "El Macaneo TV"
-        },
-        {
-          "i": "01:50",
-          "f": "03:10",
-          "p": "Como dice el dicho"
-        },
-        {
-          "i": "03:10",
-          "f": "05:40",
-          "p": "Las Mañanas del 5"
-        },
-        {
-          "i": "05:40",
-          "f": "08:00",
-          "p": "El Vuelo"
-        },
-        {
-          "i": "08:00",
-          "f": "12:00",
-          "p": "5 Deportivo"
-        },
-        {
-          "i": "12:00",
-          "f": "14:30",
+          "i": "00:05",
+          "f": "02:20",
           "p": "X0 Da Dinero"
         },
         {
-          "i": "14:30",
-          "f": "16:05",
-          "p": "Sobre las olas"
+          "i": "02:20",
+          "f": "03:50",
+          "p": "La Rosa de Guadalupe"
         },
         {
-          "i": "16:05",
+          "i": "03:50",
+          "f": "04:45",
+          "p": "El Cinco de Noche"
+        },
+        {
+          "i": "04:45",
+          "f": "05:40",
+          "p": "Noticiero TN5 Dominical"
+        },
+        {
+          "i": "05:40",
+          "f": "07:00",
+          "p": "Noticiero TN5 Matutino"
+        },
+        {
+          "i": "07:00",
+          "f": "09:00",
+          "p": "Frente a Frente"
+        },
+        {
+          "i": "09:00",
+          "f": "11:00",
+          "p": "Las Mañanas del 5"
+        },
+        {
+          "i": "11:00",
+          "f": "12:00",
+          "p": "Los Doctores"
+        },
+        {
+          "i": "12:00",
+          "f": "13:00",
+          "p": "La Rosa de Guadalupe"
+        },
+        {
+          "i": "13:00",
+          "f": "14:00",
+          "p": "Como dice el dicho"
+        },
+        {
+          "i": "14:00",
+          "f": "15:00",
+          "p": "Yo soy Betty, la fea"
+        },
+        {
+          "i": "15:00",
+          "f": "17:00",
+          "p": "#ConTODO"
+        },
+        {
+          "i": "17:00",
           "f": "18:00",
-          "p": "X-Men Orígenes: Wolverine"
+          "p": "El Hilo"
         },
         {
           "i": "18:00",
           "f": "19:00",
-          "p": "Noticiero TN5 Dominical"
+          "p": "La Rosa de Guadalupe"
         },
         {
           "i": "19:00",
           "f": "20:00",
-          "p": "El Cinco de Noche"
+          "p": "Karsu: La Fuerza de Una Madre"
         },
         {
           "i": "20:00",
-          "f": "21:45",
-          "p": "Dog. Un Viaje Salvaje"
+          "f": "21:00",
+          "p": "Guardián de mi vida"
         },
         {
-          "i": "21:45",
-          "f": "22:45",
-          "p": "Noticiero TN5 Dominical"
+          "i": "21:00",
+          "f": "22:30",
+          "p": "Noticiero TN5 Estelar"
         },
         {
-          "i": "22:45",
-          "f": "23:45",
-          "p": "Como dice el dicho"
-        },
-        {
-          "i": "23:45",
+          "i": "22:30",
           "f": "00:00",
-          "p": "El Macaneo TV"
+          "p": "Frente a Frente"
         }
       ]
     }
