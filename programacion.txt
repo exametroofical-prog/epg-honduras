@@ -30,7 +30,7 @@ STVE  [-P57t6dgMhyRS1utX7rg]  fuente: web
   23:00 - 00:00  DOCUMENTAL Documentales sobre historia, cultura, ciencia y sociedad que enriquecen el aprendizaje y promueven la reflexi
 
 Deportes TVC HON  [-P3YxJH0O5lSHk9XHDMz]  fuente: web
-  00:00 - 00:30  Compacto Futbolero en 60
+  00:00 - 00:30  Ida y Vuelta
   00:30 - 01:30  Partido en Repetición
   01:30 - 02:30  Compacto Futbolero en 60
   02:30 - 03:00  Estrellas del Futuro
@@ -46,12 +46,11 @@ Deportes TVC HON  [-P3YxJH0O5lSHk9XHDMz]  fuente: web
   14:00 - 16:00  Partido en Repetición
   16:00 - 16:30  Rey de Copas
   16:30 - 18:00  Radio House
-  18:00 - 18:30  Compacto Futbolero en 60
-  18:30 - 19:15  La Previa
-  19:15 - 21:45  Real España vs. Olimpia / Semifinal ida
-  21:45 - 22:30  Fútbol a Fondo
-  22:30 - 23:30  Radio House
-  23:30 - 00:00  Ida y Vuelta
+  18:00 - 19:00  Compacto Futbolero en 60
+  19:00 - 19:50  La Previa
+  19:50 - 22:15  Marathón vs. Olimpia / Final ida
+  22:15 - 23:30  Fútbol a Fondo
+  23:30 - 00:00  Radio House
 
 Canal 5 HD HON  [-P2rlc_nYDXmxf_2jGii]  fuente: gatotv
   00:00 - 00:30  Frente a Frente

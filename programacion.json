@@ -151,7 +151,7 @@
         {
           "i": "00:00",
           "f": "00:30",
-          "p": "Compacto Futbolero en 60"
+          "p": "Ida y Vuelta"
         },
         {
           "i": "00:30",
@@ -230,33 +230,28 @@
         },
         {
           "i": "18:00",
-          "f": "18:30",
+          "f": "19:00",
           "p": "Compacto Futbolero en 60"
         },
         {
-          "i": "18:30",
-          "f": "19:15",
+          "i": "19:00",
+          "f": "19:50",
           "p": "La Previa"
         },
         {
-          "i": "19:15",
-          "f": "21:45",
-          "p": "Real España vs. Olimpia / Semifinal ida"
+          "i": "19:50",
+          "f": "22:15",
+          "p": "Marathón vs. Olimpia / Final ida"
         },
         {
-          "i": "21:45",
-          "f": "22:30",
-          "p": "Fútbol a Fondo"
-        },
-        {
-          "i": "22:30",
+          "i": "22:15",
           "f": "23:30",
-          "p": "Radio House"
+          "p": "Fútbol a Fondo"
         },
         {
           "i": "23:30",
           "f": "00:00",
-          "p": "Ida y Vuelta"
+          "p": "Radio House"
         }
       ]
     },
