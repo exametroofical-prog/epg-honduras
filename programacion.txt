@@ -13,7 +13,7 @@ STVE  [-P57t6dgMhyRS1utX7rg]  fuente: web
   07:00 - 08:00  PLAZA SESAMO Serie infantil educativa que enseña a los niños a contar, leer, conocer colores y valores como la amistad, 
   08:00 - 09:00  TIEMPO PARA APRENDER: COMUNICACIÓN 1ER. GRADO Espacio educativo que fortalece las habilidades de comunicación, lectura y
   09:00 - 10:00  ESCUELA PARA MADRES Y PADRES Espacio de reflexión sobre el papel de padres y madres en la formación de jóvenes, su probl
-  10:00 - 10:30  FLAUTA EN MANO Guía paso a paso el aprendizaje básico del instrumento para estudiantes y público, con contenidos práctic
+  10:00 - 10:30  TECLADO EN MANO Realiza algo nuevo, deja el miedo al éxito y con tu teclado en mano, haz magia desde tu hogar.
   10:30 - 11:00  NOTICIERO CIENTÍFICO Y CULTURAL Difunde noticias y avances en ciencia, tecnología, innovación y cultura de Iberoamérica,
   11:00 - 13:00  ¿QUÉ PASÓ ENTONCES? Arnulfo Ramírez de la costa presenta hechos de honduras y el mundo, con obras e investigaciones de i
   13:00 - 14:00  DOCUMENTAL Documentales sobre historia, cultura, ciencia y sociedad que enriquecen el aprendizaje y promueven la reflexi
@@ -23,7 +23,7 @@ STVE  [-P57t6dgMhyRS1utX7rg]  fuente: web
   17:00 - 18:00  DOCUMENTAL Documentales sobre historia, cultura, ciencia y sociedad que enriquecen el aprendizaje y promueven la reflexi
   18:00 - 19:00  REP. EDUCADORES Foro educativo con expertos en docencia e invitados especiales sobre temas de interés nacional para doce
   19:00 - 19:30  NOTICIERO CIENTÍFICO Y CULTURAL Difunde noticias y avances en ciencia, tecnología, innovación y cultura de Iberoamérica,
-  19:30 - 20:00  CIENTÍFICAMENTE Programa que acerca la ciencia al público con descubrimientos, investigaciones e innovaciones que ayudan
+  19:30 - 20:00  CLANDESTINO Serie documental sobre la guerrilla urbana que en los setentas combatió al régimen priísta en México.
   20:00 - 21:00  HUELLAS HISTÓRICAS DE HONDURAS Documental que recorre lugares emblemáticos de honduras para descubrir los hechos que mol
   21:00 - 22:00  CORTO Y QUEDA Difunde y proyecta cortometrajes de menos de diez minutos, dando visibilidad a este género marginado.
   22:00 - 23:00  CIENTÍFICAMENTE Programa que acerca la ciencia al público con descubrimientos, investigaciones e innovaciones que ayudan
