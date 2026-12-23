@@ -12,21 +12,24 @@ STVE  [-P57t6dgMhyRS1utX7rg]  fuente: web
   07:00 - 08:00  PLAZA SESAMO Serie infantil educativa que enseña a los niños a contar, leer, conocer colores y valores como la amistad, 
   08:00 - 09:00  LIBROS EN ACCIÓN Un grupo de niñas y niños descubren libros y conversan con sus autores mediante entrevistas, relatos y 
   09:00 - 10:00  EDUCADORES Foro educativo con expertos en docencia e invitados especiales sobre temas de interés nacional para docentes.
-  10:00 - 10:30  TECLADO EN MANO Realiza algo nuevo, deja el miedo al éxito y con tu teclado en mano, haz magia desde tu hogar.
+  10:00 - 10:30  GUITARRA EN MANO Aprende a ejecutar la guitarra con un maestro que llega a tu hogar.
   10:30 - 11:00  NCC REPORTE CLIMÁTICO Aborda el calentamiento global y el cambio climático desde un enfoque de periodismo de soluciones 
   11:00 - 11:30  VISIONES EDUCATIVAS Video podcast que enriquece la formación de estudiantes y docentes con entrevistas y actividades prá
   11:30 - 13:00  ESPAÑOL PARA TODOS El español es rico en vocablos. Aprende a hablarlo y escribirlo bien con Andrea Obando.
   13:00 - 14:00  DOCUMENTAL Documentales sobre historia, cultura, ciencia y sociedad que enriquecen el aprendizaje y promueven la reflexi
-  14:00 - 15:00  UN AÑO PARA RECORDAR Es un especial de cierre escolar que reúne las anécdotas, experiencias y aprendizajes de los estudi
+  14:00 - 14:30  LA CLAVE DEL ÉXITO Relatos de éxito que contagian el deseo de superación en emprendedores hondureños.
+  14:30 - 15:00  NCC REVOLUCIONARIA Espacio informativo sobre cómo la inteligencia artificial transforma la ciencia, la tecnología y la s
   15:00 - 16:00  PINCELADAS Serie documental sobre artistas hondureños: su proceso creativo y cómo el arte transforma su entorno e inspir
-  16:00 - 17:00  50 AÑOS DE HISTORIA Celebramos 50 años de la Carrera de Historia de la UNAH. Un recorrido por los momentos clave.
+  16:00 - 17:00  HUELLAS HITÓRICAS DE HONDURAS Documental que recorre lugares emblemáticos de honduras para descubrir los hechos que mold
   17:00 - 18:00  DOCUMENTAL Documentales sobre historia, cultura, ciencia y sociedad que enriquecen el aprendizaje y promueven la reflexi
   18:00 - 18:30  TECLADO EN MANO Realiza algo nuevo, deja el miedo al éxito y con tu teclado en mano, haz magia desde tu hogar.
   18:30 - 19:00  ESPAÑOL PARA TODOS El español es rico en vocablos. Aprende a hablarlo y escribirlo bien con Andrea Obando.
   19:00 - 19:30  NCC REPORTE CLIMÁTICO Aborda el calentamiento global y el cambio climático desde un enfoque de periodismo de soluciones 
-  19:30 - 20:00  MANZANA CIENTÍFICA Espacio educativo que despierta la curiosidad y acerca la ciencia a los estudiantes de forma dinámica
+  19:30 - 20:00  OLOR REGIÓN Visibiliza la riqueza cultural, social y productiva de las distintas regiones del país.
   20:00 - 21:00  ¿QUÉ PASÓ ENTONCES? Arnulfo Ramírez de la costa presenta hechos de honduras y el mundo, con obras e investigaciones de i
-  21:00 - 23:00  LA PELÍCULA DE FRANCISCO MORAZÁN La película retrata la vida de Francisco Morazán, su lucha por la unión centroamericana
+  21:00 - 22:00  CÓDIGO VERDE Analiza las causas que afectan nuestro entorno desde una perspectiva periodística, académica y ciudadana.
+  22:00 - 22:30  CREADORAS Serie documental que retrata a ocho mujeres con discapacidad, destacando sus saberes, oficios y capacidades.
+  22:30 - 23:00  NI UNA MENOS, NI UNA SOLA Visibiliza la lucha contra la violencia de género en Iberoamérica, dando voz a mujeres, colect
   23:00 - 00:00  DOCUMENTAL Documentales sobre historia, cultura, ciencia y sociedad que enriquecen el aprendizaje y promueven la reflexi
 
 Deportes TVC HON  [-P3YxJH0O5lSHk9XHDMz]  fuente: web

@@ -64,7 +64,7 @@
         {
           "i": "10:00",
           "f": "10:30",
-          "p": "TECLADO EN MANO Realiza algo nuevo, deja el miedo al éxito y con tu teclado en mano, haz magia desde tu hogar."
+          "p": "GUITARRA EN MANO Aprende a ejecutar la guitarra con un maestro que llega a tu hogar."
         },
         {
           "i": "10:30",
@@ -88,8 +88,13 @@
         },
         {
           "i": "14:00",
+          "f": "14:30",
+          "p": "LA CLAVE DEL ÉXITO Relatos de éxito que contagian el deseo de superación en emprendedores hondureños."
+        },
+        {
+          "i": "14:30",
           "f": "15:00",
-          "p": "UN AÑO PARA RECORDAR Es un especial de cierre escolar que reúne las anécdotas, experiencias y aprendizajes de los estudi"
+          "p": "NCC REVOLUCIONARIA Espacio informativo sobre cómo la inteligencia artificial transforma la ciencia, la tecnología y la s"
         },
         {
           "i": "15:00",
@@ -99,7 +104,7 @@
         {
           "i": "16:00",
           "f": "17:00",
-          "p": "50 AÑOS DE HISTORIA Celebramos 50 años de la Carrera de Historia de la UNAH. Un recorrido por los momentos clave."
+          "p": "HUELLAS HITÓRICAS DE HONDURAS Documental que recorre lugares emblemáticos de honduras para descubrir los hechos que mold"
         },
         {
           "i": "17:00",
@@ -124,7 +129,7 @@
         {
           "i": "19:30",
           "f": "20:00",
-          "p": "MANZANA CIENTÍFICA Espacio educativo que despierta la curiosidad y acerca la ciencia a los estudiantes de forma dinámica"
+          "p": "OLOR REGIÓN Visibiliza la riqueza cultural, social y productiva de las distintas regiones del país."
         },
         {
           "i": "20:00",
@@ -133,8 +138,18 @@
         },
         {
           "i": "21:00",
+          "f": "22:00",
+          "p": "CÓDIGO VERDE Analiza las causas que afectan nuestro entorno desde una perspectiva periodística, académica y ciudadana."
+        },
+        {
+          "i": "22:00",
+          "f": "22:30",
+          "p": "CREADORAS Serie documental que retrata a ocho mujeres con discapacidad, destacando sus saberes, oficios y capacidades."
+        },
+        {
+          "i": "22:30",
           "f": "23:00",
-          "p": "LA PELÍCULA DE FRANCISCO MORAZÁN La película retrata la vida de Francisco Morazán, su lucha por la unión centroamericana"
+          "p": "NI UNA MENOS, NI UNA SOLA Visibiliza la lucha contra la violencia de género en Iberoamérica, dando voz a mujeres, colect"
         },
         {
           "i": "23:00",
