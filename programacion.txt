@@ -12,7 +12,7 @@ STVE  [-P57t6dgMhyRS1utX7rg]  fuente: web
   07:00 - 08:00  PLAZA SESAMO Serie infantil educativa que enseña a los niños a contar, leer, conocer colores y valores como la amistad, 
   08:00 - 09:00  LA CHUNCHETERÍA Fomentar valores, curiosidad y autoaprendizaje mediante manualidades y cuentos.
   09:00 - 10:00  EDUCADORES Foro educativo con expertos en docencia e invitados especiales sobre temas de interés nacional para docentes.
-  10:00 - 10:30  TECLADO EN MANO Realiza algo nuevo, deja el miedo al éxito y con tu teclado en mano, haz magia desde tu hogar.
+  10:00 - 10:30  FLAUTA EN MANO Guía paso a paso el aprendizaje básico del instrumento para estudiantes y público, con contenidos práctic
   10:30 - 11:00  NOTICIERO CIENTÍFICO Y CULTURAL Difunde noticias y avances en ciencia, tecnología, innovación y cultura de Iberoamérica,
   11:00 - 11:30  VISIONES EDUCATIVAS Video podcast que enriquece la formación de estudiantes y docentes con entrevistas y actividades prá
   11:30 - 13:00  ESPAÑOL PARA TODOS El español es rico en vocablos. Aprende a hablarlo y escribirlo bien con Andrea Obando.
@@ -61,7 +61,7 @@ Canal 5 HD HON  [-P2rlc_nYDXmxf_2jGii]  fuente: gatotv
   15:00 - 17:00  #ConTODO
   17:00 - 18:00  El Hilo
   18:00 - 19:00  La Rosa de Guadalupe
-  19:00 - 20:00  Karsu: La Fuerza de Una Madre
+  19:00 - 20:00  Amor Profundo
   20:00 - 21:00  Guardián de mi vida
   21:00 - 22:30  Noticiero TN5 Estelar
   22:30 - 00:00  Frente a Frente
@@ -81,7 +81,7 @@ Canal 5 HON   [-P2kf9CH99dNh6b94yCp]  fuente: gatotv
   15:00 - 17:00  #ConTODO
   17:00 - 18:00  El Hilo
   18:00 - 19:00  La Rosa de Guadalupe
-  19:00 - 20:00  Karsu: La Fuerza de Una Madre
+  19:00 - 20:00  Amor Profundo
   20:00 - 21:00  Guardián de mi vida
   21:00 - 22:30  Noticiero TN5 Estelar
   22:30 - 00:00  Frente a Frente
